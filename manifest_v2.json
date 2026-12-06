@@ -1,0 +1,41 @@
+{
+  "item": {
+    "id": "vib_player",
+    "restype": "canopus",
+    "name": "Vib_player",
+    "description": "小米手环canopus模块，使用线性马达播放音乐，与haptic_rtp搭配使用。ui参考lyra_player，音量调节是滚木，懒得删了",
+    "preview": [
+      "media/vib_player：小米手环音乐体验.webp",
+      "media/微信图片_20261206093119_29_15.jpg",
+      "media/微信图片_20261206093118_28_15.jpg"
+    ],
+    "icon": "media/appicon-final-preview.webp",
+    "cover": "media/vib_player-3x2.webp",
+    "author": [
+      {
+        "name": "xieweisheng",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.1.0",
+      "file_name": "downloads/vib_player-1.1.0.canopus",
+      "versionCode": 25,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-pro-3.101.043"
+        ]
+      }
+    }
+  },
+  "ext": {
+    "canopusManager": {
+      "minVersion": "2.0.0"
+    },
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
