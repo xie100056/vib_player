@@ -3,14 +3,14 @@
     "id": "vib_player",
     "restype": "canopus",
     "name": "Vib_player",
-    "description": "小米手环canopus模块，使用线性马达播放音乐，与haptic_rtp搭配使用。ui参考lyra_player，音量调节是滚木，懒得删了",
+    "description": "小米手环canopus模块，使用线性马达播放音乐，与haptic_rtp搭配使用。ui参考lyra_player，音量调节是滚木，懒得删了，通过vibmusic导入音乐，使用Canopusconnect传输音乐",
     "preview": [
-      "media/vib_player：小米手环音乐体验.webp",
       "media/微信图片_20261206093119_29_15.jpg",
-      "media/微信图片_20261206093118_28_15.jpg"
+      "media/微信图片_20261206093118_28_15.jpg",
+      "media/{CDF080D5-1540-4679-87C4-9499EA3A91D8}.png"
     ],
     "icon": "media/appicon-final-preview.webp",
-    "cover": "media/vib_player-3x2.webp",
+    "cover": "media/vib_player-promo-icon.webp",
     "author": [
       {
         "name": "xieweisheng",
@@ -35,7 +35,6 @@
   "ext": {
     "canopusManager": {
       "minVersion": "2.0.0"
-    },
-    "enableAstroBoxCreatorFeatures": true
+    }
   }
 }
