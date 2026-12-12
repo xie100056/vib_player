@@ -38,9 +38,5 @@
       }
     }
   },
-  "ext": {
-    "canopusManager": {
-      "minVersion": "2.0.0"
-    }
-  }
+  "ext": {}
 }
