@@ -27,9 +27,9 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "1.1.0",
-      "file_name": "downloads/vib_player-1.1.0.canopus",
-      "versionCode": 25,
+      "version": "1.1.2",
+      "file_name": "downloads/vib_player-1.1.2.canopus",
+      "versionCode": 27,
       "canopus": {
         "abi": 2,
         "targets": [
@@ -39,6 +39,10 @@
     }
   },
   "ext": {
+    "forceUpdate": {
+      "version": "1.1.2",
+      "strategy": "silent"
+    },
     "bundledResources": {
       "recommended": [
         {
